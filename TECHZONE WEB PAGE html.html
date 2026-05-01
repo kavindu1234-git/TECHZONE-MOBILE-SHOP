@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TechZone Gadget Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+        }
+
+        header {
+            background: #0b1f3a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #142b4f;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1518770660439-4636190af475') center/cover;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .section {
+            padding: 40px;
+        }
+
+        h2 {
+            color: #0b1f3a;
+        }
+
+        .category {
+            margin-bottom: 50px;
+        }
+
+        .products {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .offer {
+            background: #ffcc00;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #0b1f3a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color: #888;
+            text-decoration: line-through;
+            font-size: 0.9em;
+            margin-right: 5px;
+        }
+
+        .availability {
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>TechZone Gadget Store</h1>
+    <p>Your one-stop shop for the latest tech gadgets</p>
+</header>
+
+<nav>
+    <a href="#smartphones">Smartphones</a>
+    <a href="#laptops">Laptops</a>
+    <a href="#audio">Audio</a>
+    <a href="#wearables">Wearables</a>
+    <a href="#gaming">Gaming</a>
+</nav>
+
+<div class="hero">
+    <h2>Welcome to TechZone</h2>
+    <p>Discover the latest gadgets at unbeatable prices!</p>
+</div>
+
+<div class="offer">
+    🔥 Special Offer: Up to 30% OFF on selected smartphones & laptops! Limited time only!
+</div>
+
+<div class="section category" id="smartphones">
+    <h2>Smartphones</h2>
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="Phone">
+            <h3>iPhone 15 Pro</h3>
+            <p>Latest Apple flagship with A17 chip and pro camera system.</p>
+            <p class="price"><span class="old-price">LKR 410000</span> LKR 350000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1738830234395-a351829a1c7b?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h3>Samsung Galaxy S24</h3>
+            <p>High-performance Android phone with AI features.</p>
+            <p class="price"><span class="old-price">LKR 310000</span> LKR 260000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97" alt="Phone">
+            <h3>Google Pixel 8</h3>
+            <p>Excellent camera and pure Android experience.</p>
+            <p class="price"><span class="old-price">LKR 95000</span> LKR 70000</p>
+            <p class="availability">Limited Stock</p>
+        </div>
+
+    </div>
+</div>
+
+<div class="section category" id="laptops">
+    <h2>Laptops</h2>
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" alt="Laptop">
+            <h3>MacBook Air M2</h3>
+            <p>Ultra-thin laptop with powerful M2 chip.</p>
+            <p class="price"><span class="old-price">LKR 420000</span> LKR 350000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2" alt="Laptop">
+            <h3>Dell XPS 13</h3>
+            <p>Premium Windows laptop with stunning display.</p>
+            <p class="price"><span class="old-price">LKR 320000</span> LKR 250000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1663354027456-ce6a7e07d212?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h3>HP Pavilion 15</h3>
+            <p>Affordable performance laptop for everyday use.</p>
+            <p class="price"><span class="old-price">LKR 390000</span> LKR 350000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+    </div>
+</div>
+
+<div class="section category" id="audio">
+    <h2>Audio & Headphones</h2>
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90" alt="Headphones">
+            <h3>Sony WH-1000XM5</h3>
+            <p>Noise-cancelling premium wireless headphones.</p>
+            <p class="price"><span class="old-price">LKR 28000</span> LKR 20000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?q=80&w=1289&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h3>AirPods Pro 2</h3>
+            <p>Apple’s top-tier wireless earbuds with ANC.</p>
+            <p class="price"><span class="old-price">LKR 32000</span> LKR 25000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1558537348-c0f8e733989d?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h3>JBL Flip 6</h3>
+            <p>Portable Bluetooth speaker with deep bass.</p>
+            <p class="price"><span class="old-price">LKR 9500</span> LKR 6000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+    </div>
+</div>
+
+<div class="section category" id="wearables">
+    <h2>Smartwatches / Wearables</h2>
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="Watch">
+            <h3>Apple Watch Series 9</h3>
+            <p>Advanced health tracking and smart features.</p>
+            <p class="price"><span class="old-price">LKR 55000</span> LKR 40000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d" alt="Watch">
+            <h3>Samsung Galaxy Watch 6</h3>
+            <p>Fitness-focused smartwatch with AMOLED display.</p>
+            <p class="price"><span class="old-price">LKR 31000</span> LKR 23000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1557045136-50ed3874553c?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h3>Fitbit Charge 5</h3>
+            <p>Lightweight fitness tracker with health insights.</p>
+            <p class="price"><span class="old-price">LKR 8500</span> LKR 6000</p>
+            <p class="availability">Limited Stock</p>
+        </div>
+
+    </div>
+</div>
+
+<div class="section category" id="gaming">
+    <h2>Gaming Accessories</h2>
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h3>PS5 DualSense Controller</h3>
+            <p>Immersive gaming controller with haptic feedback.</p>
+            <p class="price"><span class="old-price">LKR 29000</span> LKR 23000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1636487658585-f23dba2ba893?q=80&w=1472&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h3>Razer Mechanical Keyboard</h3>
+            <p>RGB gaming keyboard for pro gamers.</p>
+            <p class="price"><span class="old-price">LKR 18000</span> LKR 13000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1623820919239-0d0ff10797a1?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <h3>Logitech Gaming Mouse</h3>
+            <p>High precision wireless gaming mouse.</p>
+            <p class="price"><span class="old-price">LKR 4500</span> LKR 3000</p>
+            <p class="availability">In Stock</p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 TechZone Gadget Store | Designed for Modern Tech Shopping</p>
+</footer>
+
+</body>
+</ht
